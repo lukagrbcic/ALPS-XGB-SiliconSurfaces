@@ -6,5 +6,6 @@
 *.pdf
 *.png
 *.txt
+!/license.txt
 *.CSV
 *.dat

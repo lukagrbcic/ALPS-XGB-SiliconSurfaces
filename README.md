@@ -122,8 +122,12 @@ test = inverseDesignAnalysis(train_data_r, test_data_r,
 test.get_plot_predictions() #plot the predictions helper function
 ```
 
+_______
+**COPYRIGHT AND LICENSE**
+_______
 
+ALPS-XGB is Copyright (c) 2026, The Regents of the University of California, through Lawrence Berkeley National Laboratory (subject to receipt of any required approvals from the U.S. Dept. of Energy). All rights reserved.
 
-
+See [COPYRIGHT](COPYRIGHT) for the full copyright and U.S. Government rights notice, and [license.txt](license.txt) for the modified BSD license agreement.
 
 
